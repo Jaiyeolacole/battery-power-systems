@@ -234,7 +234,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -394,7 +394,7 @@
       "dashed_lines_dash_length_ratio": 12.0,
       "dashed_lines_gap_length_ratio": 3.0,
       "default_line_thickness": 6.0,
-      "default_text_size": 50.0,
+      "default_text_size": 30.0,
       "field_names": [],
       "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
@@ -427,15 +427,24 @@
         "filename": "usb_c_in.kicad_sch",
         "name": "Root",
         "uuid": "93b5e84a-81d5-4ced-9237-3cb069488c83"
+      },
+      {
+        "filename": "charger_circuit.kicad_sch",
+        "name": "Charger_circuit",
+        "uuid": "2138e167-13c7-4c02-8f9c-5575eda295c5"
       }
     ],
-    "used_designators": "J1",
+    "used_designators": "IC1,R1-18,J1-2,U1,D1,#PWR1-26,C1-18,Q1-3",
     "variants": []
   },
   "sheets": [
     [
       "93b5e84a-81d5-4ced-9237-3cb069488c83",
       "Root"
+    ],
+    [
+      "2138e167-13c7-4c02-8f9c-5575eda295c5",
+      "Charger_circuit"
     ]
   ],
   "text_variables": {},
