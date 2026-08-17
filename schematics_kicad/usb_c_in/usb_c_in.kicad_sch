@@ -550,6 +550,257 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_3_Bridged12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Bridged12"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged12*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 0.508)
+					(end -0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_FET:2N7002"
 			(pin_names
 				(offset 0)
@@ -3348,6 +3599,16 @@
 		)
 		(uuid "5bdb1478-7589-4b23-b1a1-6dd617332e58")
 	)
+	(text "BQ MODE(PIN17)"
+		(exclude_from_sim no)
+		(at 312.42 56.388 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+		)
+		(uuid "a8ea4b3f-37b8-416b-98a3-24879aa3b502")
+	)
 	(text "EEPROM"
 		(exclude_from_sim no)
 		(at 309.372 40.894 0)
@@ -3367,6 +3628,26 @@
 			)
 		)
 		(uuid "b5d853bb-9553-42e3-9eee-3b02da9e913e")
+	)
+	(text "BQ25756E && BQ25756"
+		(exclude_from_sim no)
+		(at 318.008 46.736 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+		)
+		(uuid "bd99e648-6d7f-4a8c-9379-1dd25d4fb7aa")
+	)
+	(text "BATTERY AND LOAD SWITCH"
+		(exclude_from_sim no)
+		(at 319.786 52.07 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+		)
+		(uuid "c3ffe097-97f8-4886-81bf-ae36e581aa7a")
 	)
 	(text "ISSUES"
 		(exclude_from_sim no)
@@ -3513,6 +3794,27 @@
 			(justify left top)
 		)
 		(uuid "cdb83de0-9222-4bfb-b866-96a36d766904")
+	)
+	(text_box "I2C_BY_PASS"
+		(exclude_from_sim no)
+		(at 130.81 116.84 0)
+		(size 26.67 40.64)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 213 39 1)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "dd2960a7-daa3-4a44-93b5-c3186b86b24d")
 	)
 	(text_box "BY_PASS"
 		(exclude_from_sim no)
@@ -3876,6 +4178,26 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 135.89) (xy 138.43 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "068bfb91-f4d8-45f6-bed2-a9e112aa8723")
+	)
+	(wire
+		(pts
+			(xy 148.59 123.19) (xy 151.13 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06af6439-f242-4665-9232-fe19565ca106")
+	)
+	(wire
+		(pts
 			(xy 278.13 128.27) (xy 278.13 124.46)
 		)
 		(stroke
@@ -4226,6 +4548,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 123.19) (xy 138.43 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3641e5e6-7462-42ef-a805-9897c215f1a2")
+	)
+	(wire
+		(pts
 			(xy 76.2 31.75) (xy 88.9 31.75)
 		)
 		(stroke
@@ -4383,6 +4715,16 @@
 			(type default)
 		)
 		(uuid "4a62b5e6-4bf4-435d-8b7a-201947c68688")
+	)
+	(wire
+		(pts
+			(xy 148.59 135.89) (xy 151.13 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ab26221-b7ec-4911-b150-f779f362effc")
 	)
 	(wire
 		(pts
@@ -4603,6 +4945,16 @@
 			(type default)
 		)
 		(uuid "5f4da819-5514-4966-be9e-9877138efb36")
+	)
+	(wire
+		(pts
+			(xy 135.89 148.59) (xy 138.43 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f66bc6b-7c4b-4b41-97fa-9183ebe2874a")
 	)
 	(wire
 		(pts
@@ -4903,6 +5255,16 @@
 			(type default)
 		)
 		(uuid "84f4671c-7342-46d9-b492-37fe73ab13c3")
+	)
+	(wire
+		(pts
+			(xy 143.51 143.51) (xy 143.51 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85ab8ab4-1e85-4d30-8d58-a203dd57593e")
 	)
 	(wire
 		(pts
@@ -5406,6 +5768,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 156.21) (xy 143.51 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cffedfd7-8588-4a34-aaf9-8af9b0da22be")
+	)
+	(wire
+		(pts
 			(xy 68.58 165.1) (xy 68.58 167.64)
 		)
 		(stroke
@@ -5496,6 +5868,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 148.59) (xy 151.13 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da4be483-7cf1-4957-a64f-32ad1904ac69")
+	)
+	(wire
+		(pts
 			(xy 62.23 165.1) (xy 62.23 167.64)
 		)
 		(stroke
@@ -5503,6 +5885,16 @@
 			(type default)
 		)
 		(uuid "db42000c-002f-4c86-8fe2-adeeb76679c9")
+	)
+	(wire
+		(pts
+			(xy 143.51 156.21) (xy 143.51 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc0e5f6e-1b61-4029-b094-ddfeae1a0d19")
 	)
 	(wire
 		(pts
@@ -5616,6 +6008,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 143.51) (xy 143.51 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e42bf718-ba48-4f3d-8cba-c7a5fa3df5a3")
+	)
+	(wire
+		(pts
 			(xy 71.12 165.1) (xy 71.12 168.91)
 		)
 		(stroke
@@ -5683,6 +6085,16 @@
 			(type default)
 		)
 		(uuid "ecd9b0d3-0d4f-44d1-b594-e30919cac788")
+	)
+	(wire
+		(pts
+			(xy 144.78 130.81) (xy 143.51 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eed416ad-e156-4c52-b10c-2ad79c2d4a18")
 	)
 	(wire
 		(pts
@@ -5784,6 +6196,16 @@
 		)
 		(uuid "fed66f9b-3a19-4761-989b-e2820aaccb3a")
 	)
+	(wire
+		(pts
+			(xy 143.51 130.81) (xy 143.51 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffa79556-0a3c-4b37-aefe-686d1424ef6d")
+	)
 	(label "C_CC2"
 		(at 267.97 113.03 0)
 		(effects
@@ -5873,6 +6295,26 @@
 			(justify left bottom)
 		)
 		(uuid "26b9f5d3-476c-4023-8fe3-e4496997f4ca")
+	)
+	(label "I2Cc_IRQ_d"
+		(at 135.89 148.59 270)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify right bottom)
+		)
+		(uuid "26d4e7ee-cc4f-40e1-96ae-9c9b8185872e")
+	)
+	(label "I2Ct_SCL"
+		(at 151.13 135.89 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "27bc3ba4-6c22-4795-aecd-cccdd964af2d")
 	)
 	(label "ADCIN2"
 		(at 34.29 180.34 0)
@@ -5994,7 +6436,7 @@
 		)
 		(uuid "4414e2ff-ccee-412b-9a6f-c63cba0082f8")
 	)
-	(label "I2Cc_IRQ"
+	(label "I2Cc_IRQ_d"
 		(at 97.79 142.24 0)
 		(effects
 			(font
@@ -6014,6 +6456,16 @@
 		)
 		(uuid "5268bb9a-e776-4277-bdc8-745fd705c44b")
 	)
+	(label "I2Cc_SCL_d"
+		(at 135.89 135.89 270)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify right bottom)
+		)
+		(uuid "565390b1-0534-4fdf-b06c-b619cd97f2bc")
+	)
 	(label "I2Ct_SDA"
 		(at 77.47 190.5 270)
 		(effects
@@ -6023,6 +6475,16 @@
 			(justify right bottom)
 		)
 		(uuid "579151d2-84db-4fb7-a4a5-b2a1d4b0c40b")
+	)
+	(label "I2Cc_SCL"
+		(at 144.78 143.51 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b88efb2-f585-4b13-bdc8-7f3dd727b118")
 	)
 	(label "EPR_BLK_G"
 		(at 181.61 52.07 270)
@@ -6043,6 +6505,16 @@
 			(justify right bottom)
 		)
 		(uuid "734f8f7e-dc66-484c-a828-89940f004a5a")
+	)
+	(label "I2Ct_SDA"
+		(at 151.13 123.19 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "7837b3d1-a370-48a2-9c8c-c101e5bf8ad9")
 	)
 	(label "I2Ct_SCL"
 		(at 127 54.61 0)
@@ -6093,6 +6565,16 @@
 			(justify left bottom)
 		)
 		(uuid "8358e268-d367-4d34-a23d-7aa36fd301e9")
+	)
+	(label "I2Cc_IRQ"
+		(at 144.78 156.21 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "838b4a62-d853-434b-b630-6b8d981b03e0")
 	)
 	(label "CC2"
 		(at 100.33 102.87 0)
@@ -6184,7 +6666,7 @@
 		)
 		(uuid "97fc896a-d0f2-4a5a-a3c3-97332ff7b1bf")
 	)
-	(label "I2Cc_SCL"
+	(label "I2Cc_SCL_d"
 		(at 73.66 168.91 270)
 		(effects
 			(font
@@ -6213,6 +6695,16 @@
 			(justify right bottom)
 		)
 		(uuid "aa9420e0-cb29-4389-90a7-9d7ac6f6c16b")
+	)
+	(label "I2Cc_SDA"
+		(at 144.78 130.81 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad03a8e6-5b93-4afd-b540-0ba05a77fca2")
 	)
 	(label "EPR_EN"
 		(at 203.2 97.79 180)
@@ -6314,6 +6806,16 @@
 		)
 		(uuid "cd3f87a3-c161-4faa-9dc2-aff4df46dfed")
 	)
+	(label "I2Cc_SDA_d"
+		(at 135.89 123.19 270)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify right bottom)
+		)
+		(uuid "cdc39ce7-4d1e-4899-ad34-b1efe2d28e9d")
+	)
 	(label "I2Ct_SCL"
 		(at 81.28 190.5 270)
 		(effects
@@ -6324,6 +6826,16 @@
 		)
 		(uuid "d4c76cba-9b27-4eaa-b360-883a31d92ef6")
 	)
+	(label "I2Ct_IRQ"
+		(at 151.13 148.59 0)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify left bottom)
+		)
+		(uuid "e80b032c-3a26-4ea9-acfc-3dd33f65bc28")
+	)
 	(label "I2Cc_SCL"
 		(at 127 46.99 0)
 		(effects
@@ -6333,6 +6845,16 @@
 			(justify left bottom)
 		)
 		(uuid "ed1f1cb6-50f6-4c6a-9b68-a8d462487be3")
+	)
+	(label "I2Cc_SDA_d"
+		(at 71.12 168.91 270)
+		(effects
+			(font
+				(size 0.762 0.762)
+			)
+			(justify right bottom)
+		)
+		(uuid "ef3cd9c5-6f67-42e4-b376-31c3b178caf8")
 	)
 	(label "VIN_3V3"
 		(at 58.42 96.52 180)
@@ -6363,16 +6885,6 @@
 			(justify left bottom)
 		)
 		(uuid "f8343e9f-5d5f-4642-ae48-d0de209eb6cc")
-	)
-	(label "I2Cc_SDA"
-		(at 71.12 168.91 270)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify right bottom)
-		)
-		(uuid "f8603cc9-691d-437d-b655-d2c523d1886f")
 	)
 	(label "C_SBU2"
 		(at 88.9 41.91 0)
@@ -7057,6 +7569,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 143.51 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0403a9e0-4249-49ac-b251-fc002f98a124")
+		(property "Reference" "JP1"
+			(at 143.51 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_3"
+			(at 143.51 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 143.51 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "761fca98-c482-456a-9434-44e6f1159cec")
+		)
+		(pin "1"
+			(uuid "e909d0b6-83f4-4ec4-901c-695e5bbc8675")
+		)
+		(pin "2"
+			(uuid "a3999046-38a3-48e9-8167-352a2970e255")
+		)
+		(instances
+			(project "usb_c_in"
+				(path "/93b5e84a-81d5-4ced-9237-3cb069488c83"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 205.74 50.8 180)
 		(unit 1)
@@ -7290,6 +7885,89 @@
 			(project "usb_c_in"
 				(path "/93b5e84a-81d5-4ced-9237-3cb069488c83"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 143.51 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14910b64-13fd-4d0e-8eef-864a5b921087")
+		(property "Reference" "JP2"
+			(at 143.51 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_3"
+			(at 143.51 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 143.51 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "d861d92f-98c3-4b8e-9bc3-99509346b71d")
+		)
+		(pin "1"
+			(uuid "0bc9aaea-c075-4dc4-bab0-3392e7ab0dfa")
+		)
+		(pin "2"
+			(uuid "c656de64-b712-4b38-b5c2-e3ed5f7c08f0")
+		)
+		(instances
+			(project "usb_c_in"
+				(path "/93b5e84a-81d5-4ced-9237-3cb069488c83"
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -7855,6 +8533,89 @@
 			(project "usb_c_in"
 				(path "/93b5e84a-81d5-4ced-9237-3cb069488c83"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 143.51 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1bc0f324-50cf-41c4-a752-68d9efb3c524")
+		(property "Reference" "JP3"
+			(at 143.51 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_3"
+			(at 143.51 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 143.51 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cb7cbc0b-ff9e-4272-8280-e9db61529a6c")
+		)
+		(pin "1"
+			(uuid "0509c190-083a-4e33-8be2-8d5b85bcecf9")
+		)
+		(pin "2"
+			(uuid "c654eb2d-40f1-41c4-8512-7a70603edbe1")
+		)
+		(instances
+			(project "usb_c_in"
+				(path "/93b5e84a-81d5-4ced-9237-3cb069488c83"
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -9715,7 +10476,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "240k"
 			(at 24.13 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10745,7 +11506,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "510k"
 			(at 33.02 186.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12593,7 +13354,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f02dcd0e-a6a1-4d00-a2a5-416cd25b4fef")
 		(property "Reference" "#PWR012"
 			(at 114.3 148.59 0)
@@ -12607,7 +13367,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 147.32 0)
+			(at 114.808 147.574 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

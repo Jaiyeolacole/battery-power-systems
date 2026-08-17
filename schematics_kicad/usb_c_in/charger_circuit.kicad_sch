@@ -5,6 +5,100 @@
 	(uuid "25713ccf-c9da-4df7-93aa-551a5b5189d6")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 149.86 24.13)
+		(size 110.49 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 255 241 37 1)
+		)
+		(fill
+			(color 255 161 59 1)
+		)
+		(uuid "0668ebe9-65a5-4100-b35c-cae77d69d24c")
+		(property "Sheetname" "Power_supply"
+			(at 149.86 23.6724 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buck_5v_3v3.kicad_sch"
+			(at 149.86 75.3114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb_c_in"
+				(path "/2138e167-13c7-4c02-8f9c-5575eda295c5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 22.86)
+		(size 110.49 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 255 241 37 1)
+		)
+		(fill
+			(color 186 135 255 1)
+		)
+		(uuid "e4fb1602-1185-4274-80b6-c73ea4eee1bd")
+		(property "Sheetname" "buck-boost"
+			(at 17.78 22.4024 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "charger_bq.kicad_sch"
+			(at 17.78 74.0414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb_c_in"
+				(path "/2138e167-13c7-4c02-8f9c-5575eda295c5"
+					(page "3")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "2")
