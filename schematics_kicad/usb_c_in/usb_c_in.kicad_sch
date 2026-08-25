@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "93b5e84a-81d5-4ced-9237-3cb069488c83")
 	(paper "A4")
+	(title_block
+		(title "USB-C_7S_CHARGER")
+		(date "2026-08-18")
+		(rev "V1.0")
+		(company "KODAR EMBEDDED TECHNOLOGIES")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -7426,7 +7432,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -7509,7 +7518,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7585,7 +7597,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7668,7 +7683,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7747,7 +7765,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -7830,7 +7851,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7907,7 +7931,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7990,7 +8017,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8071,7 +8101,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8152,7 +8185,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8234,7 +8270,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8315,7 +8354,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8398,7 +8440,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8474,7 +8519,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8555,7 +8603,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8638,7 +8689,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8720,7 +8774,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8797,7 +8854,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8878,7 +8938,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8961,7 +9024,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9039,7 +9105,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9116,7 +9185,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -9197,7 +9269,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9279,7 +9354,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9356,7 +9434,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9496,7 +9577,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9589,7 +9673,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9666,7 +9753,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -9747,7 +9837,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -9829,7 +9922,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -9918,7 +10014,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9996,7 +10095,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10072,7 +10174,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -10153,7 +10258,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -10236,7 +10344,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10314,7 +10425,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10390,7 +10504,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10471,7 +10588,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -10554,7 +10674,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10631,7 +10754,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -10712,7 +10838,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -10794,7 +10923,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify right)
 			)
@@ -10887,7 +11019,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11178,7 +11313,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11261,7 +11399,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11337,7 +11478,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11419,7 +11563,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11501,7 +11648,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11584,7 +11734,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11662,7 +11815,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11739,7 +11895,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11820,7 +11979,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11901,7 +12063,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11981,7 +12146,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -12064,7 +12232,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12142,7 +12313,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12219,7 +12393,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12478,7 +12655,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -12567,7 +12747,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12643,7 +12826,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -12726,7 +12912,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12804,7 +12993,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12882,7 +13074,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12960,7 +13155,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -13036,7 +13234,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -13117,7 +13318,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -13198,7 +13402,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -13280,7 +13487,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -13362,7 +13572,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -13440,7 +13653,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -13518,7 +13734,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)

@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "V1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -626,7 +626,7 @@
       "dashed_lines_dash_length_ratio": 12.0,
       "dashed_lines_gap_length_ratio": 3.0,
       "default_line_thickness": 6.0,
-      "default_text_size": 30.0,
+      "default_text_size": 10.0,
       "field_names": [],
       "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
@@ -641,7 +641,7 @@
       "operating_point_overlay_v_precision": 3,
       "operating_point_overlay_v_range": "~V",
       "overbar_offset_ratio": 1.23,
-      "pin_symbol_size": 25.0,
+      "pin_symbol_size": 10.0,
       "text_offset_ratio": 0.15
     },
     "legacy_lib_dir": "",
@@ -664,9 +664,14 @@
         "filename": "charger_circuit.kicad_sch",
         "name": "Charger_circuit",
         "uuid": "2138e167-13c7-4c02-8f9c-5575eda295c5"
+      },
+      {
+        "filename": "esp32_chip.kicad_sch",
+        "name": "ESP32_CHIP",
+        "uuid": "476229e5-44d9-4cad-aa01-8303cff153bc"
       }
     ],
-    "used_designators": "IC1-2,R1-65,J1-2,U1-4,D1-3,#PWR1-66,C1-65,Q1-7,JP1-4,L1",
+    "used_designators": "IC1-2,R1-67,J1-3,U1-6,D1-4,#PWR1-74,C1-68,Q1-7,JP1-4,L1,TP1",
     "variants": []
   },
   "sheets": [
@@ -689,6 +694,14 @@
     [
       "0f7de1aa-9653-4a92-a88c-1c3e4f5e81b8",
       "BQ_N-CH_MOSFET"
+    ],
+    [
+      "476229e5-44d9-4cad-aa01-8303cff153bc",
+      "ESP32_CHIP"
+    ],
+    [
+      "3ee11578-0c9f-44fc-8a73-e91fc74f662f",
+      "UN_OV_circuit"
     ]
   ],
   "text_variables": {},

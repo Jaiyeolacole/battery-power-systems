@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "25713ccf-c9da-4df7-93aa-551a5b5189d6")
 	(paper "A4")
+	(title_block
+		(title "USB-C_7S_CHARGER")
+		(date "2026-08-18")
+		(rev "V1.0")
+		(company "KODAR EMBEDDED TECHNOLOGIES")
+	)
 	(lib_symbols)
 	(sheet
 		(at 149.86 24.13)
@@ -23,23 +29,26 @@
 		)
 		(uuid "0668ebe9-65a5-4100-b35c-cae77d69d24c")
 		(property "Sheetname" "Power_supply"
-			(at 149.86 23.6724 0)
+			(at 149.86 22.7834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(face "Malgun Gothic")
+					(size 2.54 2.54)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "buck_5v_3v3.kicad_sch"
-			(at 149.86 75.3114 0)
+			(at 149.86 76.0226 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 2.54 2.54)
 				)
 				(justify left top)
 			)
@@ -48,6 +57,52 @@
 			(project "usb_c_in"
 				(path "/2138e167-13c7-4c02-8f9c-5575eda295c5"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 91.44)
+		(size 107.95 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 73 90 1)
+		)
+		(uuid "3ee11578-0c9f-44fc-8a73-e91fc74f662f")
+		(property "Sheetname" "UN_OV_circuit"
+			(at 22.86 90.0934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.54 2.54)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "UN_OV_circuit.kicad_sch"
+			(at 22.86 148.4126 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.54 2.54)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb_c_in"
+				(path "/2138e167-13c7-4c02-8f9c-5575eda295c5"
+					(page "7")
 				)
 			)
 		)
@@ -70,23 +125,26 @@
 		)
 		(uuid "e4fb1602-1185-4274-80b6-c73ea4eee1bd")
 		(property "Sheetname" "buck-boost"
-			(at 17.78 22.4024 0)
+			(at 17.78 21.5134 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(face "Malgun Gothic")
+					(size 2.54 2.54)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "charger_bq.kicad_sch"
-			(at 17.78 74.0414 0)
+			(at 17.78 74.7526 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(size 2.54 2.54)
 				)
 				(justify left top)
 			)

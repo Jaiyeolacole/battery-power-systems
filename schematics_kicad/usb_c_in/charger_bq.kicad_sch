@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "bc1db022-8b87-44bf-bb0d-c82c49e81638")
 	(paper "A4")
+	(title_block
+		(title "USB-C_7S_CHARGER")
+		(date "2026-08-18")
+		(rev "V1.0")
+		(company "KODAR EMBEDDED TECHNOLOGIES")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -5818,7 +5824,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -5866,10 +5875,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "354ce631-3ece-41f7-8495-f0ffb2c4ee94")
+			(uuid "381e5d49-d4b8-414d-9ff3-07fcca4b004e")
 		)
 		(pin "2"
-			(uuid "a51daf27-4c52-44fc-b1bf-364812961c0a")
+			(uuid "e54f99de-6640-4060-a7ba-fcfba2dd2e24")
 		)
 		(instances
 			(project "usb_c_in"
@@ -5898,7 +5907,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -5946,7 +5958,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "11ed1787-0c02-4451-9cb4-a95fe3680de8")
+			(uuid "29862303-aca1-4aea-a843-8cba2271d41b")
 		)
 		(instances
 			(project "usb_c_in"
@@ -5974,7 +5986,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -6022,10 +6037,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8093324a-863d-4a88-bf87-07b8dcd20fb1")
+			(uuid "2e948c50-ceeb-4a6b-9e08-3e65599e0e92")
 		)
 		(pin "2"
-			(uuid "922e5fbd-e662-4164-bb40-b2136e8fd62a")
+			(uuid "971d1172-ce1d-4bac-9a5f-60e72a5763c5")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6053,7 +6068,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -6101,10 +6119,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c31736a9-88b7-4104-a1e7-f1713c12bfca")
+			(uuid "7b16e234-1475-4882-874a-d127d988b488")
 		)
 		(pin "2"
-			(uuid "046c236a-1c1c-463e-8862-3d15a92259ae")
+			(uuid "e5365b4d-cd70-443d-b0c5-4cadf0dc6020")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6132,11 +6150,14 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "0"
 			(at 99.822 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6180,10 +6201,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cc1b4888-d4c6-4e93-9a6d-1325ed7eab1c")
+			(uuid "23ebc1ab-2a8a-4e50-b2d6-29308a448bde")
 		)
 		(pin "2"
-			(uuid "f25eb921-9104-4246-9778-ea40e25fc64f")
+			(uuid "03211b7b-b8dd-4111-8f94-7894e3164add")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6211,7 +6232,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -6259,10 +6283,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8f7606a0-1848-4c8e-9a2d-3d902d78afeb")
+			(uuid "1fb372d8-7785-47dd-b200-8b1d815637e2")
 		)
 		(pin "2"
-			(uuid "66f703b0-4608-40ba-b2e1-738ac8086527")
+			(uuid "18cc3d68-450d-4d7c-8cca-411c4a83daf8")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6291,7 +6315,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -6341,10 +6368,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "962d49d9-ca6b-43d5-87be-efdf21c1f554")
+			(uuid "b874d58e-31d2-4ac2-8caf-541d385565aa")
 		)
 		(pin "2"
-			(uuid "9a6730d5-e33e-4253-86ac-88e741131944")
+			(uuid "29d3c692-c2b3-487f-adb0-169f57d1b3e9")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6373,7 +6400,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -6422,7 +6452,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "70a1dbe8-4492-470d-bbb5-f060785659b8")
+			(uuid "706829ac-153d-40e3-901c-d29e1068f0f1")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6451,7 +6481,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -6522,13 +6555,13 @@
 			)
 		)
 		(pin "3"
-			(uuid "db1a7f08-db09-4855-a6b5-21b7db3dece4")
+			(uuid "b1e3a761-8eb9-4ef2-a4cd-ae3dcbcd9dad")
 		)
 		(pin "2"
-			(uuid "f3ed7a4f-e5a0-44c1-b8d2-c1f622ef0a1b")
+			(uuid "8c027dc4-5a06-4c38-9854-5dd759960f14")
 		)
 		(pin "1"
-			(uuid "93267b60-4f6d-4172-86ef-c8f7822abe68")
+			(uuid "50f391f8-8992-41fb-97c7-a48993cfd6a0")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6556,7 +6589,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -6604,10 +6640,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "628762e5-706b-468c-a322-96d7daaca832")
+			(uuid "345d06c7-3901-4b37-88a3-17bc552c341a")
 		)
 		(pin "2"
-			(uuid "ab966c8f-c03e-4310-81b8-1a99e33cbd15")
+			(uuid "69c6f648-af6f-4e94-81fa-fe44df6c793a")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6635,7 +6671,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -6685,10 +6724,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f130d685-1a7e-4b33-bc09-db3762c1f77f")
+			(uuid "0e358f98-d83d-4fa7-91df-fa4e54315e39")
 		)
 		(pin "1"
-			(uuid "72240e7d-935d-4a59-ad2a-3f6b0ac88110")
+			(uuid "40f22d38-2ff6-4e9c-a109-4fe6111bda2d")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6716,7 +6755,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -6766,10 +6808,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "41b4f81e-e15a-4808-895f-da2ca3f2d290")
+			(uuid "d0b82bff-4c9c-4573-b1e1-0e1bd5f0f47f")
 		)
 		(pin "1"
-			(uuid "f846c92d-75f7-4035-ae8e-1ab828571d40")
+			(uuid "4bde10e8-e77a-4158-aa33-5f14f54a04e2")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6799,7 +6841,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -6847,7 +6892,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "149a0231-f185-459f-89f4-d91ed03d23e4")
+			(uuid "2797a7b8-b149-4a8f-a1d3-53e1cb0ba2b9")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6876,7 +6921,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -6925,7 +6973,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c8fca99-b2e9-4b36-9ad6-90fccd64ead5")
+			(uuid "73de39ee-71d3-484f-b026-a2239e3e72ff")
 		)
 		(instances
 			(project "usb_c_in"
@@ -6954,7 +7002,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -7090,115 +7141,115 @@
 			)
 		)
 		(pin "6"
-			(uuid "4a204847-25f5-4fba-8f61-03555a818cc4")
+			(uuid "911e1188-8e0f-4b30-bc97-f44027b5b0a6")
 		)
 		(pin "1"
-			(uuid "8d590a97-2689-4d5f-a445-0dc725892c13")
+			(uuid "69089b00-bd2f-4c97-9350-0e377eeba190")
 		)
 		(pin "18"
-			(uuid "4da91f31-ac07-49c2-81da-e5331801a635")
+			(uuid "d519cf25-09cc-4fb6-b7ab-75fe023033de")
 		)
 		(pin "13"
-			(uuid "bbfc75ee-c5c1-4239-afb0-9b7dc113222f")
+			(uuid "dc10f47f-4f01-4b6d-8204-5cb600e47222")
 		)
 		(pin "7"
-			(uuid "f790d2a1-4f03-45fb-8746-5450726cae5a")
+			(uuid "c2572889-058f-47bb-ad5b-1afeacc8fad5")
 		)
 		(pin "8"
-			(uuid "1aa49104-b372-4fa2-a35a-b48f831b0864")
+			(uuid "664e96b2-ac65-449c-aeff-6bad752fba97")
 		)
 		(pin "14"
-			(uuid "8c62337b-8e79-445c-845c-2bf82f4ff39e")
+			(uuid "d946b276-3349-427d-9d18-1eb294a1d80d")
 		)
 		(pin "10"
-			(uuid "07c083dc-b825-4cdb-904e-d3de2b2a0ce9")
+			(uuid "69e51f16-8d4e-4916-b945-735ebb53e38d")
 		)
 		(pin "16"
-			(uuid "6088d37f-b751-4f75-b5bf-b3a527958ae4")
+			(uuid "391d5184-624e-4124-8d7f-46addfaadc2d")
 		)
 		(pin "5"
-			(uuid "7a0ddda2-095d-4388-97cc-c2e1272a2863")
+			(uuid "f8f6c6e1-d6be-4b07-9c85-298dab31f480")
 		)
 		(pin "11"
-			(uuid "2cb771a0-afee-48dd-967f-230f456eb80d")
+			(uuid "b106aaab-6c52-4164-af48-eec4b92dcbc8")
 		)
 		(pin "3"
-			(uuid "19966ede-b054-4098-aeae-1ebd3e0b9390")
+			(uuid "e6fa6a07-d388-47f2-97b7-98f9973adf51")
 		)
 		(pin "12"
-			(uuid "ae9e8d5d-cc61-4c2a-9016-c8d177a3f3f7")
+			(uuid "99add259-8816-493a-8906-06d2a4262ae8")
 		)
 		(pin "4"
-			(uuid "cfe7198b-2ec4-4c8e-b1dd-1e53a625589f")
+			(uuid "335c630f-b62c-401d-bc42-01b1f5946aad")
 		)
 		(pin "2"
-			(uuid "da9bc3e1-d079-4e35-a7f3-1dcb2b751f5d")
+			(uuid "a67d4638-028b-4680-8183-5cf17442c1c2")
 		)
 		(pin "9"
-			(uuid "f2922c1b-a574-44ba-b26b-d094156c87de")
+			(uuid "2353d0c3-bdfd-4cad-844f-4301fbafb974")
 		)
 		(pin "15"
-			(uuid "b11d74b7-fd36-4d81-a8a2-d2aac1dddd0f")
+			(uuid "5b6cf172-cd9a-43c6-a719-4b889e8a5548")
 		)
 		(pin "17"
-			(uuid "ac797d62-f16b-49f0-bc24-37cbcbb90ca7")
+			(uuid "a531a063-5da7-4ac2-8def-c12f806c55d1")
 		)
 		(pin "22"
-			(uuid "e4bf565a-b817-4ce8-a572-d6f7bb9e3913")
+			(uuid "bb5f24bd-4d64-418a-9180-9ba2aa797fa5")
 		)
 		(pin "19"
-			(uuid "e4713f9c-9296-48b7-a617-502e957f6ced")
+			(uuid "f9c3702e-a8c8-452a-be7d-f5b85d4864e8")
 		)
 		(pin "20"
-			(uuid "95b6fd7c-96a5-453b-949c-33982a2ec463")
+			(uuid "8d51ac30-4783-4687-bce1-efc7b89b3fd8")
 		)
 		(pin "30"
-			(uuid "3dfc7526-cf4a-4af6-bf44-a6f160186813")
+			(uuid "fb64b5e1-84f6-4319-b7cc-84ac0e3534ae")
 		)
 		(pin "37"
-			(uuid "4758bd7c-96ec-4ddc-951c-e1bc949a5477")
+			(uuid "47e284e7-5009-4c9e-a38d-c753eba5d498")
 		)
 		(pin "28"
-			(uuid "8b4c7579-7380-4c81-ba1e-ece648415003")
+			(uuid "46f1b01e-ae83-4786-a8ae-701538bfa969")
 		)
 		(pin "31"
-			(uuid "55004e50-fe86-46df-8146-bd71d5b2421a")
+			(uuid "a166a59c-cdaa-4343-963d-e5d9c8e950b5")
 		)
 		(pin "32"
-			(uuid "0167e461-4954-4b93-bc5f-4062f89aa54d")
+			(uuid "99acd98f-02b7-4152-9938-0410440e3c90")
 		)
 		(pin "34"
-			(uuid "430410c1-f1c3-4a9e-b129-7d95b3ce2a45")
+			(uuid "c510fee6-61a9-4e10-a0e4-f967948495d6")
 		)
 		(pin "23"
-			(uuid "ab1cc8a4-0d67-4e47-9a89-dc198260820a")
+			(uuid "5e3067b6-4389-42ff-818f-5de2dbbe5404")
 		)
 		(pin "29"
-			(uuid "1efac072-ab31-4a58-ac9f-dbef48e5fa08")
+			(uuid "6b9f7bea-eda8-4278-9d88-a4ed92d5a6eb")
 		)
 		(pin "26"
-			(uuid "5618e699-f439-4d21-8691-e892de2871e5")
+			(uuid "3dbe1444-71b2-48e0-987a-dea2b89ebe7e")
 		)
 		(pin "27"
-			(uuid "e854bb00-5563-41ca-8e19-24398ab98e22")
+			(uuid "43d7f8e7-795e-4123-a878-b7f5ad07e320")
 		)
 		(pin "21"
-			(uuid "21d98333-77c8-420c-b6c4-4d1ba86e591d")
+			(uuid "419730ff-cbb5-4816-ba79-efd2ad4434ff")
 		)
 		(pin "24"
-			(uuid "29e13e4e-2112-460c-b733-8ecb999b15b1")
+			(uuid "68f8103f-3a89-460c-9291-ce8de02a0bfc")
 		)
 		(pin "33"
-			(uuid "02a06a2a-6048-4625-a990-bac7842484ea")
+			(uuid "e310c812-0e64-4419-a127-f11f6a3d09cc")
 		)
 		(pin "35"
-			(uuid "fb6fdf94-2a4c-4b6a-b232-1fef9bd65dca")
+			(uuid "55647b4f-a885-4648-a8c6-dffe17d4bb30")
 		)
 		(pin "36"
-			(uuid "7320ecf8-e407-47a0-9bc0-b2f3c2fad3e0")
+			(uuid "bacd3fd2-fc50-4aa9-9e21-127d3d6c1826")
 		)
 		(pin "25"
-			(uuid "b57cd533-75d6-47a1-a514-29addd18ca05")
+			(uuid "c8927e92-b673-45d3-ad0c-072cbd0431b2")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7227,7 +7278,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7275,7 +7329,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1edf9387-9232-4f97-a72f-bfc9baf462c9")
+			(uuid "c3c7ea3f-38fb-4e03-880a-ea9bde26cae0")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7303,7 +7357,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7351,10 +7408,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "14eda7c4-49b4-4818-87f9-f322b5cb0160")
+			(uuid "3e8a9c5b-5fc9-4a91-a393-dcc346ddc7b2")
 		)
 		(pin "2"
-			(uuid "29b284bd-2e9a-49a4-b7be-c2cc1bd2046c")
+			(uuid "0d5c31c4-a50e-46fe-ae73-f4a8a645c9d4")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7382,11 +7439,14 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "0"
 			(at 99.822 90.424 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7430,10 +7490,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b53ed995-20b8-4137-afe1-1d10c73bdf0f")
+			(uuid "30157825-a7dd-49e0-b0fd-78886c427eb5")
 		)
 		(pin "2"
-			(uuid "01cfbe5c-64f2-4ee9-b834-71512e627eec")
+			(uuid "9f82e774-e8fb-428e-824e-180beb2b3b4e")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7461,7 +7521,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -7511,10 +7574,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "ba03f670-711b-4784-87fd-d9a6ab21389d")
+			(uuid "bb032986-b008-4227-adfb-29181ff8b0c1")
 		)
 		(pin "1"
-			(uuid "3938f03f-59ef-4e7b-ae3d-7a8143e615df")
+			(uuid "cb000db9-e902-46d2-b097-ce00a20b66dc")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7543,7 +7606,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -7593,10 +7659,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e782028f-aac5-463f-917c-eb73a6615903")
+			(uuid "7028c75e-9fd4-4d53-9ac4-8a0216665839")
 		)
 		(pin "2"
-			(uuid "0ee4984f-dd5c-4b29-a2a5-fd6f690d52ee")
+			(uuid "9d605ad9-3908-4f5c-b681-c568d8a9178a")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7624,7 +7690,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7672,10 +7741,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2298f589-2962-468a-af35-f6b35e2b4688")
+			(uuid "51e515d0-6799-4caf-a3ec-c2572713ed00")
 		)
 		(pin "2"
-			(uuid "40194a0b-2064-4095-8372-2963423decf1")
+			(uuid "aa326833-5fa3-4a40-bb74-1a194f2a18c3")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7703,7 +7772,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7751,10 +7823,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0b710096-6d29-4bbe-872f-c49494f10bb3")
+			(uuid "777edbab-50f5-4a88-bb37-658522a6633e")
 		)
 		(pin "2"
-			(uuid "f322bb98-1526-4b68-8b94-6a72adc811db")
+			(uuid "37bd5ef6-27d9-45a8-ac8e-a3b20361e43c")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7783,7 +7855,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7831,7 +7906,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fdd661e9-5e0a-4bd2-bf77-db1d4d607d86")
+			(uuid "39a2b27d-1a75-4716-8258-9cbea393bdfd")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7860,7 +7935,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -7910,10 +7988,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e0bf73e0-e4be-42e0-b3e5-66ec3a2d40e4")
+			(uuid "0f8d98fd-2959-4a7c-8c40-e2c952f59f44")
 		)
 		(pin "2"
-			(uuid "3824bbb5-4cb1-439d-ac13-fb3836222b78")
+			(uuid "ad18bcf0-ef4f-4ab0-8e21-0c1a0160c57e")
 		)
 		(instances
 			(project "usb_c_in"
@@ -7941,7 +8019,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -7990,10 +8071,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0c3ea38-4800-4958-9764-3a10486e29e2")
+			(uuid "2d8da163-a7b2-4bd5-b97f-a4e2a69c3279")
 		)
 		(pin "2"
-			(uuid "8d173755-49b4-49ef-9a00-8ff28f8475cb")
+			(uuid "36cb221c-7c7f-45e2-8f92-9c3095e57af8")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8022,7 +8103,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8072,10 +8156,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c20e8a0c-5a93-41e7-af59-019b40d2aa24")
+			(uuid "659ee0c4-a0fd-4222-970d-380d5d1403e8")
 		)
 		(pin "2"
-			(uuid "f574bc82-f922-4710-9dec-042e73b522bb")
+			(uuid "3c7e97cd-67d5-43b8-8b7f-1d55c53b1bee")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8104,7 +8188,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8152,7 +8239,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8a157718-8cf0-4bd8-a94f-7419f767d317")
+			(uuid "050101cf-f92f-4a46-bc5f-05944f4888a7")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8180,7 +8267,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8228,10 +8318,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "77298e05-b442-4acf-9d2c-bd2cf1862319")
+			(uuid "2c91a9f2-b692-4ed4-ab38-c8503fd6da57")
 		)
 		(pin "2"
-			(uuid "bf755c00-a0eb-44de-b5a9-eccd0a4d500d")
+			(uuid "42b33ed7-13b2-4a0b-a23c-4e2bcf124f71")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8260,7 +8350,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8309,7 +8402,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f29d04c1-6407-442f-8a00-ce8f1a123acc")
+			(uuid "ecc598f9-ba21-4334-b770-6a568445bcce")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8337,7 +8430,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8387,10 +8483,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "61626846-162a-44df-aa77-08b67768581a")
+			(uuid "e90ae842-25fc-4a4c-944c-69d43147370c")
 		)
 		(pin "1"
-			(uuid "9cb8f9ed-487b-466f-a493-23c1ffba34e1")
+			(uuid "d59e5901-8a23-4ca4-bf93-eeb952589561")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8418,7 +8514,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8466,10 +8565,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5cf5f8ba-d414-4bab-ad8d-0cb7f7c2b494")
+			(uuid "a5857811-0edc-44c6-bc46-2516af434953")
 		)
 		(pin "2"
-			(uuid "7efa8acf-140c-4e54-b9cd-c4784b7a53b2")
+			(uuid "7f5eb5f4-c1c0-4dee-82fc-715179e9431a")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8497,7 +8596,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8546,10 +8648,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "837586c7-135a-4d6a-8681-a58719d488cd")
+			(uuid "309eb5e9-7b66-4525-b026-edd37b4ce8ea")
 		)
 		(pin "2"
-			(uuid "1793d1b1-0304-4fd5-bfac-6eb980aaa121")
+			(uuid "53f7dd13-8dd8-41a1-a72d-c6b1ddda6dfd")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8577,7 +8679,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8625,10 +8730,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "03f57461-306e-4cc3-82ed-3b976a045053")
+			(uuid "df6fce29-8d63-4a05-80d6-b17b718f528c")
 		)
 		(pin "2"
-			(uuid "108633d4-af57-4020-ba9f-0588388d2222")
+			(uuid "8c137458-4539-480c-9cde-32a31391f854")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8657,7 +8762,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -8705,7 +8813,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "de3253dc-31c3-4d01-827b-b9bb6e7a158d")
+			(uuid "fb8a0afc-9ddd-43bb-9a3f-ff91b1621a10")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8734,7 +8842,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8784,10 +8895,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "70687d6b-2cd6-4675-8296-6848a583d40d")
+			(uuid "0a5df4a4-c9f5-48af-a262-bc1fc87c9177")
 		)
 		(pin "1"
-			(uuid "03fe36fa-787c-49aa-b975-d63c8ed7d9f0")
+			(uuid "c46c7760-4c00-48d7-a8d5-4ee291c008fb")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8816,7 +8927,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8866,10 +8980,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "561fbe6d-3106-4e9e-a516-287489b5a69f")
+			(uuid "ab2d237b-1a33-40e7-aa99-388e856e33e6")
 		)
 		(pin "1"
-			(uuid "fd9b4b21-0403-4e38-8cbc-f238d41ecbda")
+			(uuid "b557bcfb-01a0-425a-9b57-501eb1602a26")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8897,7 +9011,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -8947,10 +9064,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "c5f9e615-5b8f-4be6-874e-0f739dcf13b3")
+			(uuid "2c7fc3e4-2636-438a-856a-eaa323577971")
 		)
 		(pin "1"
-			(uuid "d3857243-15a3-4942-923c-8029f1c5c84a")
+			(uuid "a75a6769-17d9-45c3-83ba-7316f68f67ce")
 		)
 		(instances
 			(project "usb_c_in"
@@ -8978,7 +9095,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9026,10 +9146,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "a49d69e7-7c8f-42d8-adfd-56f4d69c9762")
+			(uuid "a9e56895-21de-489d-804d-e1d4e1afb8a7")
 		)
 		(pin "1"
-			(uuid "7184fec6-251e-4a6b-a688-3767d1396b19")
+			(uuid "e9667d51-7b5a-485c-9c97-bbb98ea840f8")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9058,7 +9178,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9106,7 +9229,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "57f8e194-4f7e-4d23-880d-bcbb0277b9fe")
+			(uuid "f931dbe8-5d04-487c-87f0-f5ec21106f11")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9134,7 +9257,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9182,10 +9308,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d4195e69-d768-4c2f-a86c-33ed8930f7be")
+			(uuid "b244c9d1-7986-4180-8599-237fa1385c0e")
 		)
 		(pin "2"
-			(uuid "b84bb705-67f5-4fc0-ad1b-be857b8cda62")
+			(uuid "397cef13-75c8-4ff7-b31d-82a870fe0bb9")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9214,7 +9340,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9262,7 +9391,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e203312a-cb5e-4d2b-827e-fbff1117af5c")
+			(uuid "83ffc96d-6aae-4adc-b617-b9a9c1975b54")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9291,7 +9420,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9339,7 +9471,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fd765423-37e6-40e3-8d27-3b0e7b1cf566")
+			(uuid "224c5044-f72b-49b6-91e9-2cfce5f02395")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9368,7 +9500,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9417,7 +9552,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cced3b14-6805-4f8e-b562-15ca86f26538")
+			(uuid "74355a94-92f9-47f1-b0fa-407b96755991")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9446,7 +9581,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9495,7 +9633,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8aeea933-63b5-4a14-a327-252082ecf6ba")
+			(uuid "742e1c74-69fb-4d1c-8e5c-f9911086c2f5")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9524,7 +9662,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -9574,10 +9715,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1d060e8-9728-46ae-baf6-7a8e1eeb6c2d")
+			(uuid "b9969ac3-5817-4fc5-ac72-a8e6bfcc42c0")
 		)
 		(pin "2"
-			(uuid "755b5e4c-ec31-4993-9aef-433729734416")
+			(uuid "ab725311-7d79-419f-9a53-c04080cc8e8d")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9607,7 +9748,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9655,7 +9799,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "be534164-750f-4b86-b691-087f055b6a3a")
+			(uuid "b518dbc6-f6c6-48a2-9d3d-5136f2e10fea")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9685,7 +9829,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9733,7 +9880,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "05093c05-9d87-4fe6-ac32-d40394ab7bfe")
+			(uuid "8fcc4391-8d9f-4e34-86c3-690103f287d0")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9763,7 +9910,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9811,7 +9961,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e59b9153-590d-4ef9-8661-05ed514b310a")
+			(uuid "1ae685ae-bcbc-45a2-b716-795c455b9b9b")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9840,7 +9990,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -9889,7 +10042,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f80aea36-25c1-4f9f-af3d-c4fb59ab1c53")
+			(uuid "597ebd9c-43e7-42db-8523-5d55202f682f")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9917,7 +10070,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -9967,10 +10123,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "290a7ebe-ecd2-4085-b76c-4a1a9482a382")
+			(uuid "f6113a68-0f46-4a9e-a9bc-0ec900501391")
 		)
 		(pin "1"
-			(uuid "2fbd38b7-3171-41ed-b689-f4d9b7f1ca6b")
+			(uuid "50bf4b8b-4d4d-4e15-8eff-e6eb294355af")
 		)
 		(instances
 			(project "usb_c_in"
@@ -9999,7 +10155,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -10049,10 +10208,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c5226bdb-3ca0-4310-b2c0-e822e6e3b55a")
+			(uuid "3acdb2ac-81c7-4939-b036-fae3575807f8")
 		)
 		(pin "2"
-			(uuid "b9a2762c-f959-4d13-bf19-d5084f64a288")
+			(uuid "90cae280-534e-4bea-91bd-8c6a1226386d")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10080,7 +10239,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10128,10 +10290,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a4a1cb95-82b8-4382-8300-06928b11bbb2")
+			(uuid "91691762-0849-4cc4-9f23-c695be27bb87")
 		)
 		(pin "2"
-			(uuid "af9f6aeb-8aeb-4b4d-b889-0383636cae5e")
+			(uuid "35f9dea3-1b86-462e-bf1a-36d044e758fd")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10160,7 +10322,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10208,7 +10373,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "bf8735a6-cc41-4d32-be97-7d57b9e1e705")
+			(uuid "b6eecc87-53ac-43f9-8948-a1d01c65f2c1")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10238,7 +10403,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10286,7 +10454,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "44a49894-13f6-4709-94c9-b4d2483c1204")
+			(uuid "a4b1f35e-1eae-454c-9db0-0843eba33d1e")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10314,7 +10482,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -10364,10 +10535,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e9c92b3c-7684-4571-8340-2afe4513cc34")
+			(uuid "bdd3de4f-8aa9-4cd3-b350-f726ed3c89ee")
 		)
 		(pin "1"
-			(uuid "db425c00-d1b3-43a3-965d-5801df3d64df")
+			(uuid "906f66de-777f-400d-ab6d-df0e94f553d3")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10395,7 +10566,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10444,10 +10618,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "65567dc2-3f61-4e8d-9c63-9cd81e306ed8")
+			(uuid "ef353eaf-da72-44d2-82df-c35ced59ec44")
 		)
 		(pin "2"
-			(uuid "6449ceb9-8e73-418c-b491-989fc066c006")
+			(uuid "9fc045bd-fa03-4781-9cb4-c3441067be6e")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10475,7 +10649,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10523,10 +10700,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c83977c7-1fad-4ba7-b0fa-bfb4c5b5533f")
+			(uuid "0bf37c39-d6dd-4e51-8aca-4b647421353f")
 		)
 		(pin "2"
-			(uuid "9455dcd2-5039-4aa5-8f02-14c5bc758745")
+			(uuid "a77daf4e-7114-4adb-822b-c71706d29ff9")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10554,7 +10731,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -10604,10 +10784,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "baa7465f-c20c-473c-b64e-fb53bb9ebcb3")
+			(uuid "eae4438d-b203-46b3-af70-c87e0066df4e")
 		)
 		(pin "1"
-			(uuid "088f20d5-a35d-47f7-bafc-7d036050ee6d")
+			(uuid "e84d51c5-3ea1-4400-9fbc-31c80a79ee74")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10635,7 +10815,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10683,10 +10866,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3be44710-46a0-4a33-9d4b-cf214e042bab")
+			(uuid "8d46f87c-7897-4902-8c2b-41b42cd9da93")
 		)
 		(pin "2"
-			(uuid "952e6095-548a-49b6-b5a6-8b79c0096e26")
+			(uuid "f5d9624c-f7e5-447e-9221-cdfee9360a78")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10714,7 +10897,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -10764,10 +10950,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "08231b89-6145-4e0f-a90c-045aa17111ce")
+			(uuid "fe7c48b5-ad93-4041-bc5c-6ab204a59369")
 		)
 		(pin "1"
-			(uuid "0250890f-8e83-4035-af91-cebaa09230ee")
+			(uuid "6be235ad-34b6-4a7c-ac6f-255228eea652")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10795,7 +10981,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10843,10 +11032,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7eb4e7f6-8353-4c9f-8374-8af1495a47cf")
+			(uuid "a9eae290-b228-494b-bdd8-5ab824e3d804")
 		)
 		(pin "2"
-			(uuid "1f41d1cf-64a8-4e6e-ad25-f74a596dbffc")
+			(uuid "b3ec817d-cab2-44b9-8968-42f4d7f3d909")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10875,7 +11064,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -10923,7 +11115,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0dc2cadc-ccea-4330-a069-82a76c880efa")
+			(uuid "12d4b9ad-e048-4b40-9974-4e48e522e413")
 		)
 		(instances
 			(project "usb_c_in"
@@ -10953,7 +11145,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11001,7 +11196,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "34aa1979-377f-46c9-904f-873d154fa029")
+			(uuid "e7b0e978-bfc9-48bc-b838-985c82d3472b")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11029,7 +11224,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11077,10 +11275,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f56c15fb-c386-4c9e-bd0b-f2f8c8e6610c")
+			(uuid "b7f8e7e7-f88a-4a73-91cd-b26e8d46e735")
 		)
 		(pin "2"
-			(uuid "3dfe203c-f531-4da8-a011-612ddd5a3052")
+			(uuid "af8f3241-04f0-47ba-9852-fc90b621cd68")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11108,7 +11306,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11158,10 +11359,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "190fd9b5-2ad8-4f22-8197-81ca760bce09")
+			(uuid "d88b8e6f-80c2-4183-aff3-9b3a39df0cab")
 		)
 		(pin "1"
-			(uuid "f4c5ad2a-e2fb-4584-b096-cd83c1db7224")
+			(uuid "a2384bbf-888a-4be0-b36b-76404d3a009e")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11189,7 +11390,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11239,10 +11443,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "775ed6e5-967f-4673-a42c-0b2655bc4593")
+			(uuid "1bdc497b-7d24-4c69-88a1-ca76d84a0895")
 		)
 		(pin "1"
-			(uuid "1bb251b8-2753-474f-9000-e67070c38a20")
+			(uuid "ab2dac74-36bd-4286-9521-ff44361d00c3")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11270,7 +11474,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11320,10 +11527,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "310e9865-8ca2-4229-99c5-f2a46e5582ee")
+			(uuid "6790e290-419f-48f5-9ec9-b7efc4be8b46")
 		)
 		(pin "1"
-			(uuid "a3dd054e-90bc-4682-8c4b-bff7c7415512")
+			(uuid "4ca4e76d-d0cc-4b12-9c64-64f6aeaed814")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11352,7 +11559,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11402,10 +11612,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "73e01371-d80d-4f18-985e-fa54f02f65ba")
+			(uuid "bfe0940c-1bc2-4691-8f63-6515541c0bcb")
 		)
 		(pin "2"
-			(uuid "56e37efb-d6ee-4b7f-9bfe-eabb6edaed9c")
+			(uuid "a84e3164-8738-4d25-816e-234b3fdd8d2c")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11434,7 +11644,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11484,10 +11697,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "eaf7e0b9-38ef-4ac5-8248-72664d347aa1")
+			(uuid "780fcaac-6ad3-45ab-9d2b-c471e6f2c219")
 		)
 		(pin "2"
-			(uuid "2da51c1a-280e-48fd-ad74-83371259bbe3")
+			(uuid "1932137f-82c9-4d7f-b002-23492d9dea7b")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11515,7 +11728,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11565,10 +11781,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "86570c23-5ea5-4778-b5af-128bae73a6bc")
+			(uuid "3b5e6a04-a256-447d-83bc-03cc7df87021")
 		)
 		(pin "1"
-			(uuid "5045cc38-5eff-485d-9d27-e605eb85d6d4")
+			(uuid "3324176d-37c3-42dd-b191-a8b8c4eb4c5e")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11596,7 +11812,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11646,10 +11865,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "6d491fc0-a5b2-44e7-a1d0-d7c3923d2404")
+			(uuid "92b38eae-9cb0-436c-a7a7-e8bd53b95ea7")
 		)
 		(pin "1"
-			(uuid "06e3ff41-a4e6-4fff-8d8a-f82d91d8c472")
+			(uuid "d7061eda-fc14-4e9c-a136-8a07bd3b33ad")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11677,7 +11896,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11726,10 +11948,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "71ea6862-25b3-4205-9cd8-5109443fdb1c")
+			(uuid "76db2ccd-d878-49d2-b013-14fc46d2f91b")
 		)
 		(pin "2"
-			(uuid "296855a2-4851-4b44-8b4b-f0fe68cebab9")
+			(uuid "a48abae3-56fd-47f5-baab-b229176c7682")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11757,7 +11979,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -11807,10 +12032,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8e1bbdc5-e985-4cb1-87ca-20c92440fee5")
+			(uuid "1793be8a-ef58-4150-abac-4d465546272b")
 		)
 		(pin "1"
-			(uuid "08961757-f05e-4de1-aeb9-248a315c8e6f")
+			(uuid "9c3e125b-0bf2-4636-a08e-1c7b9b8f4e01")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11838,7 +12063,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11886,10 +12114,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c4f4e0a4-51f2-400b-9e48-bdbb0ff1627d")
+			(uuid "8073e636-2876-4635-b214-fc9b88c87084")
 		)
 		(pin "2"
-			(uuid "afd21a3e-d9ad-4674-a7f0-71509fb8dd49")
+			(uuid "4bd5195f-ba9d-49bd-bedc-c29a99623142")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11917,7 +12145,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -11965,10 +12196,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e505eff8-f81c-464e-8709-68df6a792c29")
+			(uuid "5000fad9-2ba0-4ffb-8a1b-974e9167e803")
 		)
 		(pin "2"
-			(uuid "e8e08ec3-451b-4b1f-b99c-280a79e824e6")
+			(uuid "313f8572-3fe5-4570-9067-31e351c7135e")
 		)
 		(instances
 			(project "usb_c_in"
@@ -11996,7 +12227,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -12046,10 +12280,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "0eb1233a-5f9e-4824-95da-760efe18cca0")
+			(uuid "1e331e50-0d16-41c0-ae30-98bc3673a101")
 		)
 		(pin "1"
-			(uuid "db906ce3-857b-40e1-873c-043e9012d628")
+			(uuid "e3797737-051d-48ac-9881-2d494eb677a9")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12077,7 +12311,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -12127,10 +12364,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "af298a66-e3d8-4a76-af50-d8ae7fe532d4")
+			(uuid "9b3b4b43-1743-433c-9b67-7c7981f14cba")
 		)
 		(pin "1"
-			(uuid "31e9dfc8-2cfb-404a-aad2-a40c690cdd2b")
+			(uuid "3bdd9e56-9ec0-4244-85e6-a2a91d955ad4")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12158,7 +12395,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12206,10 +12446,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8c06f4d1-4818-471e-a13c-f3e584097b90")
+			(uuid "0fd6ab3a-e15b-4bd8-9d50-965f68a8f7c4")
 		)
 		(pin "2"
-			(uuid "c7c92af7-f0f3-48a5-b856-3cf99df8c22f")
+			(uuid "07e5eb0e-0dc0-487c-ad09-39b7f589c372")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12237,7 +12477,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -12287,10 +12530,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "c4a94a7e-4a6d-40c5-935b-26d01167bbf0")
+			(uuid "0d2c3d84-3c8e-4f88-8c9f-638071465990")
 		)
 		(pin "1"
-			(uuid "36785d8b-97ab-4bf9-8f43-b9427da717ff")
+			(uuid "f18bc7e1-0295-452f-8180-529ade62b525")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12318,7 +12561,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12366,10 +12612,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "6e4de199-8eac-4b6d-818f-70e1c8bd9f3b")
+			(uuid "59b368bb-3fea-47ab-93d1-1097ce0c7a5b")
 		)
 		(pin "1"
-			(uuid "65d17f08-5f43-4812-b576-ad86c8f3ab76")
+			(uuid "8cd3550b-e838-4774-a31e-9e6e21b28a6c")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12398,7 +12644,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12446,7 +12695,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "581f947c-0926-41d2-a071-02494fa3acc2")
+			(uuid "b49c3176-5a5d-4bbb-9671-0a17ef234a1f")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12474,7 +12723,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12522,10 +12774,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e137b2e1-b4ee-43ac-a398-6bdebb5d051a")
+			(uuid "ceaea0ab-a2d0-49e0-bf27-dd36e4a1f443")
 		)
 		(pin "2"
-			(uuid "6bb69fca-f298-4dd0-b85d-3afe6b3fcd50")
+			(uuid "1d7127e9-b2de-4efe-88f5-f37dbbd5c84a")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12553,7 +12805,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12601,10 +12856,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b56732fe-363f-4086-9357-86379405ee16")
+			(uuid "dcde318c-c588-47c2-b1d7-c37103a53105")
 		)
 		(pin "2"
-			(uuid "10721bc2-c62f-41bd-ae29-b6fdd56af139")
+			(uuid "9e74600f-7dad-457e-978c-a407b463010a")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12634,7 +12889,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12683,7 +12941,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4ef2707d-cfe6-4942-8991-9f4d27cf2f72")
+			(uuid "14f59d6d-dd20-4455-9cc8-91da52f7c0a3")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12711,7 +12969,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -12761,10 +13022,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "5be4883d-b6c2-48d8-a330-66f66e09c154")
+			(uuid "cf28cf19-2c7c-4617-b924-4a08a75aa1bd")
 		)
 		(pin "1"
-			(uuid "2fe89f4a-b6ab-4efb-b4ba-63a791553f37")
+			(uuid "8315d3e4-6195-4d3b-869c-dbcc4faf7388")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12792,7 +13053,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -12840,10 +13104,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "fc28ef1a-f604-43ea-9c25-5d899e8f9798")
+			(uuid "c5f9bb76-9e2d-4016-8f05-5183cdeeb5ef")
 		)
 		(pin "2"
-			(uuid "d33074aa-bbfc-42c1-9fd6-d7642984afc8")
+			(uuid "72658718-2575-40ad-a4e7-1639f2664c36")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12871,7 +13135,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -12921,10 +13188,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "bd173d01-8581-49e7-b0d8-04534c4d5700")
+			(uuid "75c1a16d-100b-452f-a88d-eeac7b9e3981")
 		)
 		(pin "1"
-			(uuid "aa766ff0-4a1f-4d49-bf62-a65ae326655b")
+			(uuid "41cdfe01-84ef-4e9c-ab4d-d51f3ccd5d73")
 		)
 		(instances
 			(project "usb_c_in"
@@ -12952,7 +13219,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -13002,10 +13272,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "ca517ed6-c578-408e-9424-c0beef7511b8")
+			(uuid "6714548d-6c02-44ed-8dd9-337f3453f4ae")
 		)
 		(pin "1"
-			(uuid "2cc44703-6cb7-481b-b96a-f1fb8944978a")
+			(uuid "1bd05b95-87a1-42fb-a9d0-4da4b9927116")
 		)
 		(instances
 			(project "usb_c_in"
@@ -13035,7 +13305,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -13083,7 +13356,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "967df566-7c50-45ca-a88b-07335ce1e9d6")
+			(uuid "099cb37b-0e37-4761-8aed-103798fc0440")
 		)
 		(instances
 			(project "usb_c_in"
@@ -13111,7 +13384,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 			)
 		)
@@ -13159,10 +13435,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "409b5a7b-00f7-4ccb-af35-d9d1f6c8721c")
+			(uuid "909d0c8d-378d-4001-b836-80442cff8c51")
 		)
 		(pin "2"
-			(uuid "02b7fe95-12ac-49d4-ad5d-65a927fd51d1")
+			(uuid "e750970f-62eb-45bd-bf66-76a0185836d4")
 		)
 		(instances
 			(project "usb_c_in"
@@ -13190,7 +13466,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left)
 			)
@@ -13240,10 +13519,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "0a53d064-4015-42a2-9144-2eb90dcccfa6")
+			(uuid "76430c81-8cb4-4345-b731-dce260f1403a")
 		)
 		(pin "1"
-			(uuid "39b5f2af-6586-4c2e-809f-481f77bb3445")
+			(uuid "37767109-9b39-4979-ad1f-4fbb14b84111")
 		)
 		(instances
 			(project "usb_c_in"
@@ -13276,7 +13555,10 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 0.762 0.762)
+					(face "Malgun Gothic")
+					(size 0.254 0.254)
+					(thickness 0.0508)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
