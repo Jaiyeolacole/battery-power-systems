@@ -671,7 +671,7 @@
         "uuid": "476229e5-44d9-4cad-aa01-8303cff153bc"
       }
     ],
-    "used_designators": "IC1-2,R1-67,J1-3,U1-6,D1-4,#PWR1-74,C1-68,Q1-7,JP1-4,L1,TP1",
+    "used_designators": "IC1-2,IC4,R1-68,J1-4,U1-6,D1-5,#PWR1-82,C1-69,Q1-7,JP1-4,L1,TP1,SW1-2",
     "variants": []
   },
   "sheets": [

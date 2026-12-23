@@ -680,7 +680,7 @@
 	)
 	(symbol
 		(lib_id "my_schematic:LM74502HDDFR")
-		(at 86.36 76.2 0)
+		(at 120.65 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -691,7 +691,7 @@
 		(fields_autoplaced yes)
 		(uuid "3d582443-22f1-40ee-9ffe-f4b9bd3f0472")
 		(property "Reference" "IC3"
-			(at 102.87 68.58 0)
+			(at 137.16 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -701,7 +701,7 @@
 			)
 		)
 		(property "Value" "LM74502HDDFR"
-			(at 102.87 71.12 0)
+			(at 137.16 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -711,7 +711,7 @@
 			)
 		)
 		(property "Footprint" "SOT65P280X110-8N"
-			(at 115.57 171.12 0)
+			(at 149.86 135.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -723,7 +723,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm74502h.pdf?HQS=dis-mous-null-mousermode-dsf-pf-null-wwe&ts=1659509238199&ref_url=https%253A%252F%252Fwww.mouser.vn%252F"
-			(at 115.57 271.12 0)
+			(at 149.86 235.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -735,7 +735,7 @@
 			)
 		)
 		(property "Description" "Hot Swap Voltage Controllers 3.2-V to 65-V industrial RPP controller with load disconnect, OVP, and high gate drive"
-			(at 86.36 76.2 0)
+			(at 120.65 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -746,7 +746,7 @@
 			)
 		)
 		(property "Height" "1.1"
-			(at 115.57 471.12 0)
+			(at 149.86 435.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -758,7 +758,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 115.57 571.12 0)
+			(at 149.86 535.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -770,7 +770,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "LM74502HDDFR"
-			(at 115.57 671.12 0)
+			(at 149.86 635.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -782,7 +782,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-LM74502HDDFR"
-			(at 115.57 771.12 0)
+			(at 149.86 735.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -794,7 +794,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM74502HDDFR?qs=t7xnP681wgWDbfat8Yg%252B%2Fg%3D%3D"
-			(at 115.57 871.12 0)
+			(at 149.86 835.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -806,7 +806,7 @@
 			)
 		)
 		(property "Arrow Part Number" "LM74502HDDFR"
-			(at 115.57 971.12 0)
+			(at 149.86 935.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -818,7 +818,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/lm74502hddfr/texas-instruments.html?utm_currency=USD&region=nac"
-			(at 115.57 1071.12 0)
+			(at 149.86 1035.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
